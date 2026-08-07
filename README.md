@@ -273,7 +273,6 @@ This project demonstrates how C++ and OOP concepts can be applied to a real-worl
 
 **Amna Afzal**
 
-Developed as an academic C++ project focused on **Object-Oriented Programming and File Handling**.
 
 ---
 
